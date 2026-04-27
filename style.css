@@ -1,0 +1,169 @@
+/* --- Reset Basic untuk Fullscreen --- */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    /* Warna background total di luar container jika ada sisa spasi */
+    background-color: #ffffff; 
+}
+
+/* Judul H1 sesuai instruksi No 1 - Diberi margin agar tidak menempel mentok */
+.main-title {
+    margin: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+}
+
+/* --- Container Utama (Fullscreen) --- */
+.container-fullscreen {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Memastikan memenuhi tinggi layar jika konten sedikit */
+}
+
+/* --- Banner Header --- */
+.banner {
+    width: 100%;
+    /* Warna biru background diambil langsung dari gambar contoh */
+    background-color: #3b8eb9; 
+    display: flex;
+    justify-content: center; /* Memastikan gambar banner di tengah jika layarnya sangat lebar */
+    overflow: hidden;
+}
+
+.banner img {
+    /* Menyesuaikan agar gambar banner proporsional */
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Navigasi (Flexbox) --- */
+.navbar {
+    /* Warna abu-abu gelap diambil langsung dari gambar contoh */
+    background-color: #a6a6a6; 
+    padding: 10px 0;
+    width: 100%;
+}
+
+.navbar ul {
+    display: flex; /* Mengaktifkan Flexbox untuk menu */
+    justify-content: flex-end; /* Menu rata kanan sesuai contoh */
+    list-style: none;
+    margin: 0;
+    padding: 0 40px; /* Padding samping agar menu tidak mentok layar */
+}
+
+.navbar li {
+    margin-left: 25px;
+}
+
+.navbar a {
+    color: white; /* Warna teks menu putih */
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase; /* Membuat teks kapital */
+}
+
+/* --- Konten Utama (Flexbox 2 Kolom) --- */
+.content-wrapper {
+    display: flex; /* Mengaktifkan Flexbox untuk membagi kolom */
+    flex: 1; /* Mengambil sisa tinggi yang tersedia */
+    width: 100%;
+}
+
+/* Kolom Kiri: Biodata */
+.biodata-column {
+    /* Warna hijau tosca diambil langsung dari gambar contoh */
+    background-color: #92cac3; 
+    flex: 1; /* Memberikan proporsi lebar, misalnya 1 bagian */
+    padding: 40px; /* Padding lebih besar untuk kesan fullscreen */
+    color: #333;
+}
+
+.biodata-column h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #000;
+}
+
+.profile-frame {
+    width: 180px; /* Sedikit diperbesar untuk fullscreen */
+    height: 180px;
+    border: 3px solid white; /* Frame putih tebal sesuai contoh */
+    overflow: hidden;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white; /* Jaga-jaga jika gambar tidak proporsional */
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Memastikan gambar memenuhi frame tanpa distorsi */
+}
+
+.bio-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+/* Kolom Kanan: Pengalaman Kerja */
+.work-column {
+    background-color: #ffffff; /* Warna background putih */
+    flex: 2; /* Kolom kanan lebih lebar, misalnya 2 bagian */
+    padding: 40px;
+}
+
+.work-column h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #000;
+}
+
+/* --- Tabel Pengalaman Kerja --- */
+.job-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.job-table th {
+    /* Warna hijau tosca header tabel sama dengan background biodata */
+    background-color: #92cac3; 
+    color: #000;
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid #fff; /* Pemisah putih tipis */
+}
+
+.job-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee; /* Garis abu-abu tipis antar baris */
+    color: #333;
+}
+
+/* --- Footer --- */
+.footer {
+    /* Warna abu-abu gelap footer sama dengan navbar */
+    background-color: #a6a6a6; 
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    width: 100%;
+    font-size: 13px;
+    margin-top: auto; /* Memastikan footer tetap di bawah jika konten sedikit */
+}
+
+.footer p {
+    margin: 0;
+}
